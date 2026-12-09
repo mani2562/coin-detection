@@ -61,7 +61,7 @@ plt.show()
 # Expected output
 ~~~
 ## OUTPUT:
-![alt text](image.png)
+<img width="495" height="542" alt="image" src="https://github.com/user-attachments/assets/503dad63-5859-4d44-a2dd-fcad79429a95" />
 ## CODE:
 ~~~
 # Convert image to grayscale
@@ -76,7 +76,8 @@ plt.subplot(122); plt.imshow(imageGray,cmap='gray');plt.title("Grayscale Image")
 # Expected output
 ~~~
 ## OUTPUT:
-![alt text](image-1.png)
+<img width="977" height="520" alt="image" src="https://github.com/user-attachments/assets/6258f31d-3151-42ce-b1ca-e9213ef351d5" />
+
 ## CODE:
 ~~~
 # Split cell into channels
@@ -96,7 +97,7 @@ plt.show()
 # Expected output
 ~~~
 ## OUTPUT:
-![alt text](image-2.png)
+<img width="1010" height="267" alt="image" src="https://github.com/user-attachments/assets/8da2fe82-fd2a-40b7-9478-6fd6ec66606b" />
 ## CODE:
 ~~~
 threshold_value = 50
@@ -114,7 +115,8 @@ plt.show()
 # Expected output
 ~~~
 ## OUTPUT:
-![alt text](image-3.png)
+<img width="385" height="415" alt="image" src="https://github.com/user-attachments/assets/59bf6b0d-6183-4507-81fd-1998a242fcfe" />
+
 ## CODE:
 ~~~
 kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(5, 5))
@@ -135,7 +137,8 @@ plt.axis("on")
 plt.show()
 ~~~
 ## OUTPUT:
-![alt text](image-4.png)
+
+<img width="370" height="417" alt="image" src="https://github.com/user-attachments/assets/3bbd5751-ec66-4bec-87f9-579f0215bc2f" />
 ## CODE:
 ~~~
 plt.figure(figsize=(8, 7))
@@ -145,7 +148,8 @@ plt.axis("on")
 plt.show()
 ~~~
 ## OUTPUT:
-![alt text](image-5.png)
+<img width="378" height="421" alt="image" src="https://github.com/user-attachments/assets/dce24b63-bd9a-4a62-97e1-8dbbd996193c" />
+
 ## CODE:
 ~~~
 params = cv2.SimpleBlobDetector_Params()
@@ -188,7 +192,7 @@ keypoints = detector.detect(dilated)
 print("Number of coins detected:", len(keypoints))
 ~~~
 ## OUTPUT:
-![alt text](image-6.png)
+<img width="330" height="62" alt="image" src="https://github.com/user-attachments/assets/fd2098c2-a89b-4a78-bd8f-6408d9a16908" />
 
 ## 5. Image Processing Functions Used
 
@@ -220,6 +224,3 @@ The coin detection experiment was performed successfully using OpenCV. The image
 
 This experiment demonstrates how image processing and blob detection techniques can be used to identify and count coins in an image. Simple Blob Detection helps identify objects based on their color, area, circularity, convexity, and inertia.
 
-**Submitted By:**  
-KARNAM PAREESH NAIDU  
-**Register Number:** 212225230129
